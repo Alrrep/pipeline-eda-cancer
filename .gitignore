@@ -1,0 +1,12 @@
+# Ignorar datos originales y procesados
+data/
+*.xlsx
+*.csv
+
+# Ignorar archivos temporales de Python o del sistema
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignorar los reportes generados temporalmente 
+# out/
